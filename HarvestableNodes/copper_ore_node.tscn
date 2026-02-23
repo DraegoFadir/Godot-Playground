@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://ca6wa2k6l8f2x"]
+
+[ext_resource type="Script" uid="uid://nf4gaaxyo7h2" path="res://harvestable_node.gd" id="1_wq76e"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_0xm2m"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0xm2m"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h2yge"]
+
+[node name="CopperOreNode" type="StaticBody3D" unique_id=624864164]
+script = ExtResource("1_wq76e")
+node_name = "Copper Ore Node"
+enable_color_overlay = true
+overlay_color = Color(0.9054526, 0.34027264, 0.09078819, 1)
+metadata/_custom_type_script = "uid://nf4gaaxyo7h2"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1045116481]
+mesh = SubResource("BoxMesh_0xm2m")
+surface_material_override/0 = SubResource("StandardMaterial3D_0xm2m")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2023602524]
+shape = SubResource("BoxShape3D_h2yge")

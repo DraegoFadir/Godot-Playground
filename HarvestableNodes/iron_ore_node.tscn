@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://b5yaagbgneoxb"]
+
+[ext_resource type="Script" uid="uid://nf4gaaxyo7h2" path="res://harvestable_node.gd" id="1_o0mx2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0xm2m"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_h2yge"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0xm2m"]
+albedo_color = Color(0.28978065, 0.1601282, 0.09848305, 1)
+
+[node name="IronOreNode" type="StaticBody3D" unique_id=1375876421]
+script = ExtResource("1_o0mx2")
+node_name = "Iron Ore Node"
+overlay_color = Color(0.97738343, 0.3975011, 0.72516716, 1)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=655404650]
+shape = SubResource("BoxShape3D_0xm2m")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1592433345]
+mesh = SubResource("BoxMesh_h2yge")
+surface_material_override/0 = SubResource("StandardMaterial3D_0xm2m")

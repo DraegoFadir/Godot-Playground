@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://md3lai83322h"]
+
+[ext_resource type="Script" uid="uid://nf4gaaxyo7h2" path="res://harvestable_node.gd" id="1_3fepa"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_4tw8d"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lpw7n"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qkat8"]
+
+[node name="TinOreNode" type="StaticBody3D" unique_id=1151838548]
+script = ExtResource("1_3fepa")
+metadata/_custom_type_script = "uid://nf4gaaxyo7h2"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1920058697]
+mesh = SubResource("BoxMesh_4tw8d")
+surface_material_override/0 = SubResource("StandardMaterial3D_lpw7n")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1805854617]
+shape = SubResource("BoxShape3D_qkat8")

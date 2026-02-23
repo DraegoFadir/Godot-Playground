@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://dmuujvujr0uyi"]
+
+[ext_resource type="Script" uid="uid://cq4huje6nkiu3" path="res://player.gd" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://diw3ptrpjmf32" path="res://Scripts/input_controller.gd" id="3_i3pqv"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_sh265"]
+
+[node name="Player" type="CharacterBody3D" unique_id=732791032]
+script = ExtResource("1_4flbx")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1741874686]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_sh265")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1212368977]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+
+[node name="Raycast" type="RayCast3D" parent="Camera3D" unique_id=1518443882]
+unique_name_in_owner = true
+target_position = Vector3(0, 0, -2)
+
+[node name="MovementComponent" type="Node" parent="." unique_id=1290538653]
+
+[node name="InputController" type="Node" parent="." unique_id=823403001]
+unique_name_in_owner = true
+script = ExtResource("3_i3pqv")
+metadata/_custom_type_script = "uid://diw3ptrpjmf32"
