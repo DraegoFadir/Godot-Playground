@@ -10,6 +10,7 @@
 
 [node name="TinOreNode" type="StaticBody3D" unique_id=1151838548]
 script = ExtResource("1_3fepa")
+node_name = "Tin Ore Node"
 metadata/_custom_type_script = "uid://nf4gaaxyo7h2"
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1920058697]

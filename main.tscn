@@ -1,9 +1,10 @@
 [gd_scene format=3 uid="uid://b40s4o61phfw7"]
 
-[ext_resource type="PackedScene" uid="uid://ca6wa2k6l8f2x" path="res://HarvestableNodes/copper_ore_node.tscn" id="2_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://dl2lmq66bxwm8" path="res://Assets/Scenes/Nodes/coal_ore_node.tscn" id="2_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://dmuujvujr0uyi" path="res://player.tscn" id="2_h2yge"]
-[ext_resource type="PackedScene" uid="uid://b5yaagbgneoxb" path="res://HarvestableNodes/iron_ore_node.tscn" id="3_lquwl"]
-[ext_resource type="PackedScene" uid="uid://md3lai83322h" path="res://HarvestableNodes/tin_ore_node.tscn" id="4_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://bdfip4bj6u47w" path="res://Assets/Scenes/Nodes/copper_ore_node.tscn" id="3_h2yge"]
+[ext_resource type="PackedScene" uid="uid://i7c3o1750euo" path="res://Assets/Scenes/Nodes/gold_ore_node.tscn" id="4_lquwl"]
+[ext_resource type="PackedScene" uid="uid://bvnorxnttmmeu" path="res://Assets/Scenes/Nodes/iron_ore_node.tscn" id="5_7mycd"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ig7tw"]
 albedo_color = Color(0.13287684, 0.410118, 0.14782736, 1)
@@ -21,14 +22,14 @@ material = SubResource("StandardMaterial3D_ig7tw")
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1759301711]
 transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 7.9163857, 0)
 
-[node name="CopperOreNode" parent="." unique_id=624864164 instance=ExtResource("2_1bvp3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -15)
+[node name="CoalOreNode" parent="." unique_id=679891975 instance=ExtResource("2_0xm2m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, -20)
 
-[node name="IronOreNode" parent="." unique_id=1375876421 instance=ExtResource("3_lquwl")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 1, -15)
+[node name="CopperOreNode" parent="." unique_id=1543144946 instance=ExtResource("3_h2yge")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0.7, -20)
 
-[node name="TinOreNode" parent="." unique_id=1151838548 instance=ExtResource("4_1bvp3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 1, -15)
-node_name = "Tin Ore Node"
-enable_color_overlay = true
-overlay_color = Color(0.550157, 0.5234242, 0.55135876, 1)
+[node name="GoldOreNode" parent="." unique_id=1458762495 instance=ExtResource("4_lquwl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0.7, -20)
+
+[node name="IronOreNode" parent="." unique_id=1477304823 instance=ExtResource("5_7mycd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0.7, -20)
