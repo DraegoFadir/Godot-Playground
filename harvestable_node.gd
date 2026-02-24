@@ -28,10 +28,11 @@ func harvest(damage: int = 1) -> bool:
 	current_health -= damage
 	if current_health <= 0:
 		var drop_amount = randi_range(min_drop_amount, max_drop_amount)
+		var position = global_position
 		
 		for i in range(drop_amount):
 			var drop = dropped_item_scene.instantiate()
-			drop.global_position = global_position
+			drop.global_position = position
 			get_parent().add_child(drop)
 			
 		queue_free()
